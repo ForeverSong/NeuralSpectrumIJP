@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "neural-spectrum-ratchetting"
+authors:
+  - family-names: "Peng"
+    given-names: "Bo-Rong"
+license: MIT
+version: "1.0.0"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Peng"
+      given-names: "Bo-Rong"
+  title: "A thermodynamically admissible neural-spectrum viscoelastic-viscoplastic theory for time-dependent multiaxial ratchetting of crosslinked photopolymers: well-posed finite element implementation and specimen-scale identification"
+  journal: "International Journal of Plasticity"
+  year: 2026
+  notes: "Submitted"
+references:
+  - type: article
+    authors:
+      - family-names: "Wang"
+        given-names: "Junye"
+      - family-names: "Chen"
+        given-names: "Kaijuan"
+      - family-names: "Yu"
+        given-names: "Chao"
+      - family-names: "Kan"
+        given-names: "Qianhua"
+      - family-names: "Kang"
+        given-names: "Guozheng"
+    title: "A thermodynamically consistent fractional viscoelastic-viscoplastic constitutive model for time-dependent ratchetting of photosensitive resin"
+    journal: "International Journal of Plasticity"
+    volume: 196
+    start: "104571"
+    year: 2026
+    doi: "10.1016/j.ijplas.2025.104571"
